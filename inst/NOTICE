@@ -1,0 +1,14 @@
+financialinstrumentsaccounting
+Copyright 2026 RiskDataScience GmbH
+
+Licensed under the Apache License, Version 2.0. The complete license text is
+included in the installed package as licenses/Apache-2.0.txt.
+
+The bundled reference profiles are synthetic and contain no real customer,
+bank, or personal data. External accounting standards and legal texts are not
+redistributed with this package.
+
+CRAN preparation: renamed the R package from financialAccountingEngine to
+financialinstrumentsaccounting; updated package references, authorship metadata,
+documentation and release verification. Original implementation by
+Dimitrios Geromichalos and RiskDataScience GmbH.

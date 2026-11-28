@@ -1,0 +1,33 @@
+Package: financialinstrumentsaccounting
+Title: Financial Instruments Accounting Reference Engine
+Version: 0.1.1
+Authors@R: c(
+    person("RiskDataScience GmbH", role = c("aut", "cph")),
+    person("Dimitrios", "Geromichalos",
+           email = "riskdatascience@web.de", role = "cre"))
+Description: Native, granular calculations for financial-instrument accounting,
+    including classification, measurement, effective interest, impairment,
+    scenario-weighted expected credit losses, modifications, derecognition,
+    hedge accounting, journals, disclosures, model backtesting,
+    reconciliation, controls, and audit lineage. Provides explicit policy
+    inputs and reproducible synthetic reference profiles. It is an independent
+    reference implementation and does not constitute audited accounting
+    software or authoritative accounting advice.
+License: Apache License (== 2.0)
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: digest, jsonlite
+Suggests: knitr, pkgbuild, pkgload, rcmdcheck, rmarkdown, roxygen2,
+        testthat (>= 3.0.0)
+VignetteBuilder: knitr
+Config/testthat/edition: 3
+URL: https://github.com/rds0001/financial-instruments-accounting-r
+BugReports: https://github.com/rds0001/financial-instruments-accounting-r/issues
+Config/roxygen2/version: 8.1.1
+NeedsCompilation: no
+Packaged: 2026-11-06 09:12:05 UTC; qwert123
+Author: RiskDataScience GmbH [aut, cph],
+  Dimitrios Geromichalos [cre]
+Maintainer: Dimitrios Geromichalos <riskdatascience@web.de>
+Repository: CRAN
+Date/Publication: 2026-11-28 15:20:26 UTC
